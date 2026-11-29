@@ -1,0 +1,3 @@
+interface:
+  display_name: "OpenCode Electron Desktop Debug"
+  short_description: "Inspect and verify fixes in OpenCode Electron"
